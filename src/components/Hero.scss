@@ -1,0 +1,78 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #d30000; // Grof red
+  color: white;
+  font-family: 'Inter', sans-serif;
+
+  &__content {
+    position: absolute;
+    z-index: 2;
+    text-align: left;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 2rem;
+    top: 20%; // Adjust based on design
+    
+    h1 {
+      font-size: 8rem;
+      line-height: 0.9;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .btn {
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+
+    &--primary {
+      background: white;
+      color: #d30000;
+    }
+
+    &--secondary {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+  }
+
+  &__image-wrapper {
+    position: absolute;
+    bottom: 0;
+    right: 10%; // Adjust to match layout
+    width: 60vh; // Adjust size
+    height: 80vh;
+    z-index: 1;
+    display: flex;
+    align-items: flex-end;
+  }
+
+  &__image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transform-origin: bottom center;
+  }
+}
